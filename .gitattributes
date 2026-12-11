@@ -1,0 +1,5 @@
+*.ips binary
+*.png binary
+*.cs text eol=lf
+*.md text eol=lf
+*.cmd text eol=crlf
